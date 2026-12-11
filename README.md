@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/pradipgirhe/leetcode-solutions/tree/master/0007-reverse-integer) |
+| [0050-powx-n](https://github.com/pradipgirhe/leetcode-solutions/tree/master/0050-powx-n) |
 | [0400-nth-digit](https://github.com/pradipgirhe/leetcode-solutions/tree/master/0400-nth-digit) |
 ## Binary Search
 |  |
@@ -47,4 +48,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/pradipgirhe/leetcode-solutions/tree/master/0118-pascals-triangle) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/pradipgirhe/leetcode-solutions/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
